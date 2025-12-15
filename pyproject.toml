@@ -1,0 +1,23 @@
+[project]
+name = "dt-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=0.24.0",
+    "bert-score>=0.3.13",
+    "evaluate>=0.4.0",
+    "lint-ii>=0.1.0",
+    "sacrebleu>=2.3.0",
+    "sacremoses>=0.1.1",
+    "sentence-transformers>=2.2.0",
+    "sentencepiece>=0.2.1",
+    "spacy>=3.7.0",
+    "streamlit>=1.28.0",
+    "torch>=2.0.0",
+    "transformers>=4.35.0",
+]
+
+[tool.uv.sources]
+nl-core-news-lg = { url = "https://github.com/explosion/spacy-models/releases/download/nl_core_news_lg-3.7.0/nl_core_news_lg-3.7.0-py3-none-any.whl" }
